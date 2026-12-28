@@ -55,6 +55,14 @@
 
 Напишите боту [@BurchTimeProductionbot](https://t.me/BurchTimeProductionbot).
 
+## In English
+
+**BurchTV is a home screen (launcher) for Android TV and Google TV.** Clock, weather, news, internet radio, smart home (Yandex, Tuya, Smart Life), calendar, screensaver and a phone remote on one screen. The interface is in Russian.
+
+**Install:** download **BurchTV-Phone.apk** from [Releases](../../releases/latest) to an Android 7+ phone on the same Wi-Fi as the TV, and it will install BurchTV for you. Or copy **BurchTV-TV.apk** to a TV or TV box with Android 6+ and open it there.
+
+BurchTV is free. It works only after you link the TV to Telegram, which takes about a minute. The source code is not published.
+
 ## Права
 
 © BurchTime. Все права защищены. Исходный код не публикуется, условия в файле [LICENSE](LICENSE).
