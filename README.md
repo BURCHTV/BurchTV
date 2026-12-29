@@ -29,8 +29,8 @@
 
 1. Скачайте **BurchTV для телефона** из раздела [Releases](../../releases/latest) и установите. Нужен Android 7 или новее.
 2. Подключите телефон и телевизор к одной сети Wi-Fi.
-3. Откройте приложение и войдите через Telegram.
-4. Приложение покажет, как включить отладку на телевизоре, найдёт его, установит BurchTV и привяжет к вашему Telegram. QR-код не понадобится.
+3. Откройте приложение и войдите через Telegram или Яндекс.
+4. Приложение покажет, как включить отладку на телевизоре, найдёт его, установит BurchTV и привяжет к вашему аккаунту. QR-код не понадобится.
 
 Потом телефон останется пультом: кнопки, тачпад, передача файлов и настройки.
 
@@ -39,13 +39,13 @@
 1. Скачайте **BurchTV для телевизора** из раздела [Releases](../../releases/latest).
 2. Перенесите файл на телевизор: флешкой или через браузер телевизора.
 3. Откройте файл на телевизоре и нажмите «Установить».
-4. На экране появится QR-код. Наведите на него камеру телефона и подтвердите привязку в Telegram.
+4. На экране появится QR-код. Наведите на него камеру телефона и войдите через Telegram или Яндекс.
 
-> **Без привязки к Telegram BurchTV не работает.** Привязка бесплатная и занимает минуту.
+> **BurchTV работает после входа через Telegram или Яндекс.** Вход бесплатный и занимает минуту.
 
 Если телевизор пишет «Установка заблокирована», разрешите «Неизвестные источники» для приложения, которым открываете файл: Настройки → Безопасность.
 
-**Нужно:** телевизор на Android 6 или новее, около 300 МБ свободного места, интернет и Telegram на телефоне.
+**Нужно:** телевизор на Android 6 или новее, около 300 МБ свободного места, интернет, аккаунт Telegram или Яндекса.
 
 ## Обновления
 
@@ -54,6 +54,7 @@
 ## Вопросы и помощь
 
 Напишите боту [@BurchTimeProductionbot](https://t.me/BurchTimeProductionbot).
+Нет Telegram? Откройте [«Мой BurchTV»](https://burchtime.ru/v/me) и войдите через Яндекс.
 
 ## In English
 
@@ -61,7 +62,7 @@
 
 **Install:** download **BurchTV-Phone.apk** from [Releases](../../releases/latest) to an Android 7+ phone on the same Wi-Fi as the TV, and it will install BurchTV for you. Or copy **BurchTV-TV.apk** to a TV or TV box with Android 6+ and open it there.
 
-BurchTV is free. It works only after you link the TV to Telegram, which takes about a minute. The source code is not published.
+BurchTV is free. It works only after you sign in with Telegram or Yandex, which takes about a minute. The source code is not published.
 
 ## Права
 
