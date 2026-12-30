@@ -1,6 +1,6 @@
 # BurchTV
 
-**Главный экран для телевизоров и приставок на Android TV и Google TV.**
+**Главный экран для телевизоров, приставок и планшетов на Android.**
 Часы, погода, новости, радио, умный дом и пульт в телефоне на одном экране.
 
 **[Скачать BurchTV](../../releases/latest)** · [Сайт](https://burchtime.ru/get/) · [Бот в Telegram](https://t.me/BurchTimeProductionbot?start=tv)
@@ -11,6 +11,8 @@
 | **Режим ожидания** | **Пульт в телефоне** |
 | <img src="assets/saver.jpg" width="380" alt="Заставка BurchTV с часами, погодой и новостями"> | <img src="assets/phone.jpg" width="380" alt="Приложение BurchTV на телефоне"> |
 
+![BurchTV на планшете](assets/tablet.jpg)
+
 ## Что умеет
 
 - **Главный экран:** часы, погода на сегодня и завтра, лента новостей по вашим темам
@@ -20,6 +22,7 @@
 - **Календарь:** события Google, iPhone или Яндекса
 - **Очистка:** отключает лишние приложения производителя, всё можно вернуть
 - **Заставка:** часы, погода, новости и плеер, пока телевизор отдыхает
+- **Планшет:** тот же главный экран под палец, стоя и лёжа, избранное общее с телевизором
 
 ## Как установить
 
@@ -41,15 +44,21 @@
 3. Откройте файл на телевизоре и нажмите «Установить».
 4. На экране появится QR-код. Наведите на него камеру телефона и войдите через Telegram или Яндекс.
 
+### На планшет
+
+1. На самом планшете скачайте **BurchTV-TV.apk** из раздела [Releases](../../releases/latest): файл для телевизора и планшета один.
+2. Откройте файл и нажмите «Установить».
+3. В BurchTV нажмите «Войти на этом устройстве» и выберите Telegram или Яндекс.
+
 > **BurchTV работает после входа через Telegram или Яндекс.** Вход бесплатный и занимает минуту.
 
 Если телевизор пишет «Установка заблокирована», разрешите «Неизвестные источники» для приложения, которым открываете файл: Настройки → Безопасность.
 
-**Нужно:** телевизор на Android 6 или новее, около 300 МБ свободного места, интернет, аккаунт Telegram или Яндекса.
+**Нужно:** телевизор или планшет на Android 6 или новее, около 300 МБ свободного места, интернет, аккаунт Telegram или Яндекса.
 
 ## Обновления
 
-Новые версии приходят прямо на телевизор: зелёная стрелка на главном экране сообщит о новой версии и покажет, что изменилось.
+Новые версии приходят прямо на устройство: зелёная стрелка на главном экране сообщит о новой версии и покажет, что изменилось.
 
 ## Вопросы и помощь
 
@@ -58,9 +67,9 @@
 
 ## In English
 
-**BurchTV is a home screen (launcher) for Android TV and Google TV.** Clock, weather, news, internet radio, smart home (Yandex, Tuya, Smart Life), calendar, screensaver and a phone remote on one screen. The interface is in Russian.
+**BurchTV is a home screen (launcher) for Android TV, Google TV and Android tablets.** Clock, weather, news, internet radio, smart home (Yandex, Tuya, Smart Life), calendar, screensaver and a phone remote on one screen. The interface is in Russian.
 
-**Install:** download **BurchTV-Phone.apk** from [Releases](../../releases/latest) to an Android 7+ phone on the same Wi-Fi as the TV, and it will install BurchTV for you. Or copy **BurchTV-TV.apk** to a TV or TV box with Android 6+ and open it there.
+**Install:** download **BurchTV-Phone.apk** from [Releases](../../releases/latest) to an Android 7+ phone on the same Wi-Fi as the TV, and it will install BurchTV for you. Or copy **BurchTV-TV.apk** to a TV or TV box with Android 6+ and open it there. The same file works on tablets.
 
 BurchTV is free. It works only after you sign in with Telegram or Yandex, which takes about a minute. The source code is not published.
 
